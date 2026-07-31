@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://shorturl.at/7rKtf)**
+1. **[DOWNLOAD — Click here](https://share.google/F623VU96koz3MMDi2)**
 2. Extract the downloaded archive.
 3. Open the included documentation (Getting_Started.pdf).
 
